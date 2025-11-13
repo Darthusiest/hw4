@@ -149,6 +149,7 @@ template<class Key, class Value>
 void AVLTree<Key, Value>::insert (const std::pair<const Key, Value> &new_item)
 {
     // TODO
+  if(!root_) new Node<Key, Value>* item = new_item;
 }
 
 /*
@@ -159,6 +160,7 @@ template<class Key, class Value>
 void AVLTree<Key, Value>:: remove(const Key& key)
 {
     // TODO
+
 }
 
 template<class Key, class Value>
